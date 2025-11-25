@@ -1,0 +1,5 @@
+{
+  "name": "Course Management System",
+  "description": "A comprehensive system for managing students, teachers, departments, expenses, and finances for a tutoring center. The UI is in Kurdish.",
+  "requestFramePermissions": []
+}
